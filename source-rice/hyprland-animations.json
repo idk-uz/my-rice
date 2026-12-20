@@ -1,0 +1,90 @@
+{
+  "curves": [
+    {
+      "name": "ryokuRiceEase",
+      "x0": 0.25,
+      "x1": 0.25,
+      "y0": 0.1,
+      "y1": 1
+    },
+    {
+      "name": "macMotionOut",
+      "x0": 0.22,
+      "x1": 0.28,
+      "y0": 0.7,
+      "y1": 1
+    },
+    {
+      "name": "macMotionIn",
+      "x0": 0.4,
+      "x1": 0.8,
+      "y0": 0,
+      "y1": 0.65
+    }
+  ],
+  "items": [
+    {
+      "bezier": "ryokuRiceEase",
+      "enabled": true,
+      "leaf": "windows",
+      "speed": 4,
+      "style": "popin 90%"
+    },
+    {
+      "bezier": "ryokuRiceEase",
+      "enabled": true,
+      "leaf": "fade",
+      "speed": 4,
+      "style": ""
+    },
+    {
+      "bezier": "ryokuRiceEase",
+      "enabled": true,
+      "leaf": "layers",
+      "speed": 4,
+      "style": "fade"
+    },
+    {
+      "bezier": "macMotionOut",
+      "enabled": true,
+      "leaf": "windowsIn",
+      "speed": 2.8,
+      "style": "popin 94%"
+    },
+    {
+      "bezier": "macMotionIn",
+      "enabled": true,
+      "leaf": "windowsOut",
+      "speed": 2,
+      "style": "popin 94%"
+    },
+    {
+      "bezier": "macMotionOut",
+      "enabled": true,
+      "leaf": "fadeIn",
+      "speed": 2.6,
+      "style": ""
+    },
+    {
+      "bezier": "macMotionIn",
+      "enabled": true,
+      "leaf": "fadeOut",
+      "speed": 2,
+      "style": ""
+    },
+    {
+      "bezier": "macMotionOut",
+      "enabled": true,
+      "leaf": "windowsMove",
+      "speed": 2.7,
+      "style": ""
+    },
+    {
+      "bezier": "macMotionOut",
+      "enabled": true,
+      "leaf": "workspaces",
+      "speed": 3.5,
+      "style": "slide"
+    }
+  ]
+}

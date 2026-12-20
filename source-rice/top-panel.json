@@ -1,0 +1,23 @@
+{
+  "barWidgets": [
+    "appleMenu",
+    "appMenus",
+    "volume",
+    "keyboard",
+    "notifications",
+    "wifi",
+    "bluetooth",
+    "privacy",
+    "controlCenter",
+    "clock"
+  ],
+  "barHeight": 28,
+  "barStyle": "liquid",
+  "barBgOpacity": 0,
+  "accent": "#0a84ff",
+  "appearanceMode": "dark",
+  "showDate": true,
+  "showSeconds": false,
+  "use24h": true,
+  "showBatteryPercent": true
+}

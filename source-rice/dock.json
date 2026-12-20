@@ -1,0 +1,17 @@
+{
+  "iconSize": 40,
+  "spacing": 5,
+  "margin": 5,
+  "cornerRadius": 16,
+  "magnification": 1.28,
+  "magnificationEnabled": true,
+  "glassOpacity": 0.26,
+  "dockStyle": "blur",
+  "hideMode": "smart",
+  "bounceOnLaunch": true,
+  "showIndicators": true,
+  "showLabels": true,
+  "showThumbs": true,
+  "showTrash": true,
+  "iconTint": false
+}

@@ -1,0 +1,11 @@
+{
+  "KPlugin": {
+    "Id": "myricemotion",
+    "Name": "My Rice window motion",
+    "Description": "Small 94 percent scale and fade on open and close",
+    "Category": "Window Open/Close Animation",
+    "EnabledByDefault": false
+  },
+  "X-Plasma-API": "javascript",
+  "X-KWin-Exclusive-Category": "toplevel-open-close-animation"
+}

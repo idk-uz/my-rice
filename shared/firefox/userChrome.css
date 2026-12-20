@@ -1,0 +1,74 @@
+/* Give the window buttons a Mac-like look without changing what they do. */
+@-moz-document url("chrome://browser/content/browser.xhtml") {
+  .titlebar-buttonbox .titlebar-button {
+    --traffic-fill: transparent;
+    --traffic-edge: transparent;
+    min-width: 22px !important;
+    width: 22px !important;
+    padding-inline: 0 !important;
+    background-color: transparent !important;
+    background-image: radial-gradient(circle at center, var(--traffic-fill) 0 5px, var(--traffic-edge) 5.2px 5.8px, transparent 6.2px) !important;
+  }
+  .titlebar-buttonbox .titlebar-close { --traffic-fill: #ff6059; --traffic-edge: #dc4844; }
+  .titlebar-buttonbox .titlebar-min { --traffic-fill: #ffbd2e; --traffic-edge: #dfa41e; }
+  .titlebar-buttonbox :is(.titlebar-max, .titlebar-restore) { --traffic-fill: #28c841; --traffic-edge: #1da834; }
+  .titlebar-buttonbox .titlebar-button > .toolbarbutton-icon {
+    padding: 0 !important;
+    width: 8px !important;
+    height: 8px !important;
+    opacity: 0 !important;
+  }
+  .titlebar-buttonbox .titlebar-button:is(:hover, :focus-visible) > .toolbarbutton-icon {
+    opacity: 1 !important;
+    fill: #292323 !important;
+    color: #292323 !important;
+  }
+}
+
+/* Keep the Safari-style changes in the main toolbar, out of pages and dialogs. */
+@-moz-document url("chrome://browser/content/browser.xhtml") {
+  #navigator-toolbox {
+    --rxw-separator: color-mix(in srgb, currentColor 13%, transparent);
+    --rxw-raised: color-mix(in srgb, currentColor 8%, transparent);
+    --tab-border-radius: 8px !important;
+    border-bottom: 1px solid var(--rxw-separator) !important;
+  }
+
+  #TabsToolbar {
+    padding-block: 2px 0 !important;
+  }
+
+  #tabbrowser-tabs .tab-background {
+    border-radius: 8px !important;
+    margin-block: 4px !important;
+    box-shadow: none !important;
+  }
+
+  #tabbrowser-tabs .tabbrowser-tab[visuallyselected] .tab-background {
+    outline: 1px solid var(--rxw-separator) !important;
+    outline-offset: -1px !important;
+    background-image: linear-gradient(var(--rxw-raised), transparent) !important;
+  }
+
+  #nav-bar {
+    box-shadow: none !important;
+    border-block-start: 0 !important;
+  }
+
+  #urlbar {
+    --urlbar-border-radius: 10px !important;
+    --urlbarview-border-radius: 10px !important;
+    --urlbar-background-border-radius: 10px !important;
+  }
+
+  @media (min-width: 1100px) {
+    #nav-bar-customization-target > #urlbar-container {
+      max-width: 770px;
+      margin-inline: auto;
+    }
+  }
+
+  #nav-bar .toolbarbutton-1 {
+    --toolbarbutton-border-radius: 8px;
+  }
+}

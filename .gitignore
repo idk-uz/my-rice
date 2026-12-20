@@ -1,0 +1,6 @@
+*.bak
+*.tar
+*.tar.gz
+*.zip
+
+/local-assets/

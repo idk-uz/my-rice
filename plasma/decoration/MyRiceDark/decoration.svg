@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="72" height="36" viewBox="0 0 72 36">
+<rect id="decoration-topleft" x="0" y="0" width="8" height="8" fill="#29292e"/>
+<rect id="decoration-top" x="8" y="0" width="8" height="8" fill="#29292e"/>
+<rect id="decoration-topright" x="16" y="0" width="8" height="8" fill="#29292e"/>
+<rect id="decoration-left" x="0" y="8" width="8" height="16" fill="#29292e"/>
+<rect id="decoration-center" x="8" y="8" width="8" height="16" fill="#29292e"/>
+<rect id="decoration-right" x="16" y="8" width="8" height="16" fill="#29292e"/>
+<rect id="decoration-bottomleft" x="0" y="24" width="8" height="8" fill="#29292e"/>
+<rect id="decoration-bottom" x="8" y="24" width="8" height="8" fill="#29292e"/>
+<rect id="decoration-bottomright" x="16" y="24" width="8" height="8" fill="#29292e"/>
+<rect id="decoration-inactive-topleft" x="24" y="0" width="8" height="8" fill="#303036"/>
+<rect id="decoration-inactive-top" x="32" y="0" width="8" height="8" fill="#303036"/>
+<rect id="decoration-inactive-topright" x="40" y="0" width="8" height="8" fill="#303036"/>
+<rect id="decoration-inactive-left" x="24" y="8" width="8" height="16" fill="#303036"/>
+<rect id="decoration-inactive-center" x="32" y="8" width="8" height="16" fill="#303036"/>
+<rect id="decoration-inactive-right" x="40" y="8" width="8" height="16" fill="#303036"/>
+<rect id="decoration-inactive-bottomleft" x="24" y="24" width="8" height="8" fill="#303036"/>
+<rect id="decoration-inactive-bottom" x="32" y="24" width="8" height="8" fill="#303036"/>
+<rect id="decoration-inactive-bottomright" x="40" y="24" width="8" height="8" fill="#303036"/>
+<rect id="decoration-maximized-center" x="49" y="1" width="20" height="30" fill="#29292e"/>
+</svg>
